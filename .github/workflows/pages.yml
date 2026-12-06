@@ -1,9 +1,8 @@
 name: Deploy GitHub Pages
 
-# Disabled auto-run until Pages source is set to "GitHub Actions"
-# and the github-pages environment allows the main branch.
-# Until then, npm run deploy publishes via the gh-pages branch.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
