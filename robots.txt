@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lijovijayan.dev/sitemap-index.xml

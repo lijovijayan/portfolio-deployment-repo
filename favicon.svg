@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lijo Vijayan">
+	<style>
+		.tile { fill: #18181b; }
+		.mark { stroke: #f7f7f5; fill: #18181b; }
+		@media (prefers-color-scheme: dark) {
+			.tile { fill: #ededed; }
+			.mark { stroke: #111110; fill: #ededed; }
+		}
+	</style>
+	<rect class="tile" width="64" height="64" rx="14" />
+	<path
+		class="mark"
+		d="M22 17.5v26.5h26.5"
+		fill="none"
+		stroke-width="5.5"
+		stroke-linejoin="miter"
+	/>
+	<circle class="mark" cx="22" cy="17.5" r="5.25" stroke-width="3.5" />
+	<circle class="mark" cx="22" cy="44" r="5.25" stroke-width="3.5" />
+	<circle class="mark" cx="48.5" cy="44" r="5.25" stroke-width="3.5" />
+</svg>
